@@ -12,7 +12,7 @@ function App() {
   const [socket, setSocket] = useState(null);
 
   useEffect(() => {
-    const ws = new WebSocket("ws://localhost:8080/ws");
+    const ws = new WebSocket("wss://onlinecompiler-r0nf.onrender.com/ws");
     socketRef.current = ws;
     setSocket(ws);
 
